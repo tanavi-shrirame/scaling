@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samruddhi Pure Veg</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+    }
+
+    header {
+      background-color: #0088cc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px;
+      background-color: #f4faff;
+    }
+
+    .hero img {
+      width: 250px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .menu-item {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 15px;
+      width: 200px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .menu-item h3 {
+      margin: 0 0 5px;
+      color: #0088cc;
+    }
+
+    footer {
+      background-color: #0088cc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Samruddhi Pure Veg</h1>
+    <p>Pure Vegetarian Restaurant • Jeur, Solapur</p>
+  </header>
+
+  <div class="hero">
+    <h2>Welcome to Samruddhi Pure Veg!</h2>
+    <p>Delicious and hygienic meals served with love.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Veg_thali.jpg" alt="Veg Thali">
+  </div>
+
+  <section>
+    <h2>Our Menu</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <h3>Veg Thali</h3>
+        <p>₹120</p>
+      </div>
+      <div class="menu-item">
+        <h3>Paneer Butter Masala</h3>
+        <p>₹150</p>
+      </div>
+      <div class="menu-item">
+        <h3>Dal Tadka</h3>
+        <p>₹100</p>
+      </div>
+      <div class="menu-item">
+        <h3>Chapati / Roti</h3>
+        <p>₹20</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>📍 Jeur, Tal. Karmala, Dist. Solapur</p>
+    <p>📞 +91 98765 43210</p>
+    <p>🕒 Open: 9:00 AM - 10:00 PM</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Samruddhi Pure Veg | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
